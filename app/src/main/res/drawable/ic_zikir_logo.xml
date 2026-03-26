@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Outer Circle -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M60,10A50,50 0,1 1,60,110A50,50 0,1 1,60,10Z" />
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,20A40,40 0,1 1,60,100A40,40 0,1 1,60,20Z" />
+    <!-- Beads -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,35A5,5 0,1 1,60,45A5,5 0,1 1,60,35Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,45A5,5 0,1 1,78,55A5,5 0,1 1,78,45Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,65A5,5 0,1 1,85,75A5,5 0,1 1,85,65Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,85A5,5 0,1 1,78,95A5,5 0,1 1,78,85Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,95A5,5 0,1 1,60,105A5,5 0,1 1,60,95Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,85A5,5 0,1 1,42,95A5,5 0,1 1,42,85Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,65A5,5 0,1 1,35,75A5,5 0,1 1,35,65Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,45A5,5 0,1 1,42,55A5,5 0,1 1,42,45Z" />
+    <!-- Center Text / Symbol (Arabic Allah or simple heart/star) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,50L62,56L68,56L63,60L65,66L60,62L55,66L57,60L52,56L58,56Z" />
+</vector>

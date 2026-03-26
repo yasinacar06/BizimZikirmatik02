@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.BizimZikirmatik" parent="Theme.MaterialComponents.Light" />
+</resources>

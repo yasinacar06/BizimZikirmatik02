@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "855065156410",
+    "project_id": "bizim-zikirmatik-06",
+    "storage_bucket": "bizim-zikirmatik-06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855065156410:android:36f496b5db129824134e03",
+        "android_client_info": {
+          "package_name": "com.yacar.bizimzikirmatik"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "855065156410-g4v7h1liio4d5nnni6965tujdmkfjnrm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yacar.bizimzikirmatik",
+            "certificate_hash": "6e689f18eb9be1d117dbf45a5e31410c5cdcfdb9"
+          }
+        },
+        {
+          "client_id": "855065156410-7ic9fkgmcknp3l9nkivsvb39aem0fqiv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx2kFe1LhB-5mzHiblXO_PDL1Hs0XU0y8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
